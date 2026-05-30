@@ -1,0 +1,86 @@
+body{
+    background: rgba(255, 0, 0, 0.288);
+}
+.gt{
+    font-size: xxx-large;
+    margin: 10px auto;
+}
+h1{
+    text-align: center;
+    font-size: 150%
+}
+.box{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.div{
+    color: white;
+    width: 200px;
+    height: 190px;
+    margin: 10px;
+    border-radius: 10px;
+    background: black;
+    display: grid;
+    grid-template-columns: 20% 8% 72%;
+    grid-template-rows: 30% 70%;
+    padding: 10px;
+    grid-template-areas:
+    "logo logo h1"
+    "icone txt txt" ;
+}
+.div h1{
+    grid-area: h1;
+}
+.icone{
+    grid-area: icone;
+    width: 90%;
+    margin-top: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+p{
+    grid-area: txt;
+    padding-left: 5px;
+}
+.logo{
+    grid-area: logo;
+    margin-right: auto;
+    margin-left: auto;
+    height: 100%;
+    width: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+img{
+    width: 40px;
+}
+.html{
+    border-top: 10px solid rgb(209, 99, 41);
+}
+.css{
+        border-top: 10px solid rgb(99, 39, 252);
+}
+.js{
+        border-top: 10px solid rgb(240, 186, 38);
+}
+@media screen and (max-width:750px) 
+{.box{
+    display: block;
+}
+.div{
+    margin-right: auto;
+    margin-left: auto;
+}
+.gt{
+    font-size: xx-large;
+    margin: 20px auto;
+}
+}
+.gt{
+    transition: 0.2s;
+}
+    
+
+
+
